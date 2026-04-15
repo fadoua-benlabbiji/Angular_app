@@ -1,12 +1,21 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+
+import { Salutation } from './salutation/salutation';
+import { Profil } from './profil/profil';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [Salutation,Profil],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('mon-projet');
+  titre       = 'Mon Application Angular 20'; 
+  description = 'Ma première application Angular !'; 
+  annee       = 2025; 
+  version     = 'Angular v20'; 
+  prenom :string = 'Fadoua';
+  noteMax : number = 20;
+  estEtudiant : boolean= true;
 }
